@@ -1,0 +1,15 @@
+.emiano-seo-breadcrumbs ol {
+	display: flex;
+	flex-wrap: wrap;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.emiano-seo-breadcrumbs li {
+	display: flex;
+	margin: 0;
+	padding: 0;
+}
+.emiano-seo-breadcrumbs__sep {
+	margin: 0 .5em;
+}

@@ -1,0 +1,10 @@
+{
+	"apiVersion": 3,
+	"name": "emiano-seo/breadcrumbs",
+	"title": "EMIANO Breadcrumbs",
+	"category": "widgets",
+	"icon": "admin-links",
+	"textdomain": "emiano-seo",
+	"editorScript": "file:./index.js",
+	"style": "emiano-seo-breadcrumbs"
+}
